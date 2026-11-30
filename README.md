@@ -15,10 +15,6 @@ It lets Claude, Cursor, VS Code, Windsurf and any MCP client call the API as too
 
 ChartQuery runs this server for you at **`https://mcp.chartquery.com/`** (Streamable HTTP). Send your API key in the `x-api-key` header; nothing to install.
 
-```sh
-claude mcp add --transport http chartquery https://mcp.chartquery.com/ --header "x-api-key: YOUR_API_KEY"
-```
-
 ```json
 {
   "mcpServers": {
@@ -35,12 +31,6 @@ claude mcp add --transport http chartquery https://mcp.chartquery.com/ --header 
 The hosted server and this package expose the same API; run the package locally when you want stdio, your own network egress, or to self-host it.
 
 ## Run it locally
-
-### Claude Code
-
-```sh
-claude mcp add chartquery --env CHARTQUERY_API_KEY=YOUR_API_KEY -- npx -y @chartquery/mcp
-```
 
 ### Claude Desktop, Cursor, Windsurf and other clients
 
