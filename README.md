@@ -1,5 +1,7 @@
 # ChartQuery MCP Server
 
+[![chartquery/chartquery-mcp MCP server](https://glama.ai/mcp/servers/chartquery/chartquery-mcp/badges/score.svg)](https://glama.ai/mcp/servers/chartquery/chartquery-mcp)
+
 Official [Model Context Protocol](https://modelcontextprotocol.io) server for the [ChartQuery](https://www.chartquery.com) chart and QR code API.
 
 Generate chart images, diagrams, barcodes, QR codes and thermal labels on demand. PNG, SVG or PDF output.
