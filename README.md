@@ -1,5 +1,7 @@
 # ChartQuery MCP Server
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-chartquery-chartquery-mcp-2b937729/badge.svg)](https://www.tensorblock.co/mcp/servers/github-chartquery-chartquery-mcp-2b937729)
+
 [![chartquery/chartquery-mcp MCP server](https://glama.ai/mcp/servers/chartquery/chartquery-mcp/badges/score.svg)](https://glama.ai/mcp/servers/chartquery/chartquery-mcp)
 
 Official [Model Context Protocol](https://modelcontextprotocol.io) server for the [ChartQuery](https://www.chartquery.com) chart and QR code API.
